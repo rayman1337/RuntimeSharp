@@ -1,0 +1,20 @@
+﻿# Visual Studio
+.vs/
+*.user
+*.suo
+*.cache
+
+# Build output
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio extensions
+*.vsix
+
+# NuGet
+packages/
+*.nupkg
+
+# IDE
+.vscode/
+.idea/
